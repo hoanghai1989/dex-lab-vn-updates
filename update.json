@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://github.com/hoanghai1989/dex-lab-vn-updates/releases/download/v46/Dex-Lab-VN-v46.apk",
-  "changelog": "Thêm thư viện 12 giao diện Dex Lab VN, có hoàn tác và lưu giao diện riêng.",
-  "mandatory": false,
-  "sha256": "THAY_BANG_MA_SHA256_CUA_APK",
   "versionCode": 46,
-  "versionName": "1.0.46"
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/hoanghai1989/dex-lab-vn-updates/releases/download/v1.0/Dex-Lab-VN-v1.0.apk",
+  "sha256": "6ee4327ed247be37d7f3c1fc9250009323927510f193cd91d95749806a9d2b0d",
+  "changelog": "Dex Lab VN V1.0: thư viện 12 giao diện, cập nhật trực tiếp và kết nối Companion.",
+  "mandatory": false
 }
