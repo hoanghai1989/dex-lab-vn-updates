@@ -1,1 +1,8 @@
-{"apkUrl":"https://github.com/hoanghai1989/dex-lab-vn-updates/releases/download/v1.01/Dex-Lab-VN-v1.01.apk","changelog":"Dex Lab VN V1.01: cam hành trình CameraX, khóa video thủ công và tự khóa khi va chạm, ảnh xe theo mẫu tải từ GitHub, danh sách xe mở rộng, kiểm tra tương thích, phục hồi phiên lái và gửi vị trí đỗ xe sang điện thoại chính.","mandatory":false,"sha256":"57b0005e168f83439255accf70ebfac747225a3dd8321fb1a51f59d860f7bbb3","versionCode":47,"versionName":"1.01"}
+{
+  "versionCode": 48,
+  "versionName": "1.02",
+  "apkUrl": "https://github.com/hoanghai1989/dex-lab-vn-updates/releases/download/v1.02/Dex-Lab-VN-v1.02.apk",
+  "sha256": "5a7f0c2dd01e0f1ee4d5a8d8f104feca879d302b2f2c75a0f5528b9e6d967d38",
+  "mandatory": false,
+  "changelog": "V1.02: giao diện Tết Hoa Đào/Hoa Mai luxury, cam hành trình 3 chế độ Tắt cam/Xem/Ghi hình, sửa khung cam đen khi bật lại, thu phóng cam bằng nút chữ."
+}
