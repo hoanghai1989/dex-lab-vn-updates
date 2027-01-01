@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "images": {
+    "byd-atto-3": {
+      "file": "byd-atto-3.webp",
+      "sha256": "95107dadfbddc67e244c788500e5363fdb6f69e25250a26306918db117f9eec2",
+      "bytes": 34292,
+      "width": 1200,
+      "height": 450
+    },
+    "ford-ranger": {
+      "file": "ford-ranger.webp",
+      "sha256": "78a31b8ae52337d40bbaf4bb83a304dbad0e806c2a73876e416efab6b7aed305",
+      "bytes": 61768,
+      "width": 1200,
+      "height": 450
+    },
+    "gwm-haval-haval-h6": {
+      "file": "gwm-haval-haval-h6.webp",
+      "sha256": "aa39d0172982a08d28bd8517b42fa60749f73ee76c6b39f2fc484e1852c9acc9",
+      "bytes": 38492,
+      "width": 1200,
+      "height": 450
+    },
+    "honda-city": {
+      "file": "honda-city.webp",
+      "sha256": "e59f418e854c7245ad4775e788fed0d3f1b77f4628904e297af42edd490a82a0",
+      "bytes": 64260,
+      "width": 1200,
+      "height": 450
+    },
+    "honda-cr-v": {
+      "file": "honda-cr-v.webp",
+      "sha256": "e7255545bf3ddb52d20e0d0c255e81310bf1bd8740e8a445d2c73bce0db09bf0",
+      "bytes": 34484,
+      "width": 1200,
+      "height": 450
+    },
+    "hyundai-accent": {
+      "file": "hyundai-accent.webp",
+      "sha256": "0a3f34fe97f080e0891686fcf35143032320ca2af676b1593a23e9ea25cb5f39",
+      "bytes": 36834,
+      "width": 1200,
+      "height": 450
+    },
+    "kia-carnival": {
+      "file": "kia-carnival.webp",
+      "sha256": "a533ac1de04e5491d1d681ce16043356b3b9f320940add83ffda711fd6caa983",
+      "bytes": 47134,
+      "width": 1200,
+      "height": 450
+    },
+    "kia-k3": {
+      "file": "kia-k3.webp",
+      "sha256": "03be03f43910b7ff62ab89210823f1a77f101759bbf1ab6634c657f88b829ca1",
+      "bytes": 49478,
+      "width": 1200,
+      "height": 450
+    },
+    "kia-morning": {
+      "file": "kia-morning.webp",
+      "sha256": "63de6847b2664a1201097bf8a6f2712a862016c1df88e4b594b4b52c89db6b20",
+      "bytes": 47968,
+      "width": 1200,
+      "height": 450
+    },
+    "kia-seltos": {
+      "file": "kia-seltos.webp",
+      "sha256": "cc96330afaa7153967a4f23969662aea25ad814aac9b27553e2e0dd32a4ccbdd",
+      "bytes": 60522,
+      "width": 1200,
+      "height": 450
+    },
+    "kia-sorento": {
+      "file": "kia-sorento.webp",
+      "sha256": "c9b340caa08fd0afd0b582e7fd5fa293653314eff31b1fe4c95216acfb82254c",
+      "bytes": 43876,
+      "width": 1200,
+      "height": 450
+    },
+    "kia-sportage": {
+      "file": "kia-sportage.webp",
+      "sha256": "bb5db390aa17601892fb38499dd0da0b560da731b8632c1479ebf890400d34f1",
+      "bytes": 70652,
+      "width": 1200,
+      "height": 450
+    },
+    "lynk-co-06": {
+      "file": "lynk-co-06.webp",
+      "sha256": "f5a42bb5455b8a2a3f124bcd76d7d36f4e491bdd33c103ea0e037859a1be719b",
+      "bytes": 33014,
+      "width": 1200,
+      "height": 450
+    },
+    "mazda-cx-5": {
+      "file": "mazda-cx-5.webp",
+      "sha256": "0d2c5ff8e1ec5bb0401c27637f9530eb3bf8f83ec88641dd5edc07c976b29fb0",
+      "bytes": 36552,
+      "width": 1200,
+      "height": 450
+    },
+    "mg-mg5": {
+      "file": "mg-mg5.webp",
+      "sha256": "ee70eec4e4f328f8d8e835ec70e0befb478e06611c7a6a048e54e9b905629df7",
+      "bytes": 36154,
+      "width": 1200,
+      "height": 450
+    },
+    "mitsubishi-xpander": {
+      "file": "mitsubishi-xpander.webp",
+      "sha256": "3eab884678031402ca3850816b4341bc97243eae5b5c62389ea98c7b412f5573",
+      "bytes": 65582,
+      "width": 1200,
+      "height": 450
+    },
+    "omoda-jaecoo-omoda-c5": {
+      "file": "omoda-jaecoo-omoda-c5.webp",
+      "sha256": "a5f959f84a38a275b26225c60b5c9f834679b9a2b9c9e9e3bfaf3b6e651324aa",
+      "bytes": 37744,
+      "width": 1200,
+      "height": 450
+    },
+    "toyota-camry": {
+      "file": "toyota-camry.webp",
+      "sha256": "287e793d0c3ff8678754a019d9ab7861131d9c0675dc30dd490f8df73f534ffa",
+      "bytes": 52280,
+      "width": 1200,
+      "height": 450
+    },
+    "toyota-corolla-cross": {
+      "file": "toyota-corolla-cross.webp",
+      "sha256": "8b0fdce4040568f39240d084616ba45a4625a63a19d43a886a728e7cf4d895e0",
+      "bytes": 46476,
+      "width": 1200,
+      "height": 450
+    },
+    "toyota-fortuner": {
+      "file": "toyota-fortuner.webp",
+      "sha256": "06e45479a6b4aa3cbf078e3e182d97596becb684465d6a75a39facc1354405be",
+      "bytes": 59394,
+      "width": 1200,
+      "height": 450
+    },
+    "toyota-innova-cross": {
+      "file": "toyota-innova-cross.webp",
+      "sha256": "63b7cc8efbd2d46f3c830e13fe1ddd1f3de550ea233d5f864b68aaffeb8490ca",
+      "bytes": 44832,
+      "width": 1200,
+      "height": 450
+    },
+    "toyota-land-cruiser": {
+      "file": "toyota-land-cruiser.webp",
+      "sha256": "4feff67d58085e8ea73e2da2170bdd00c9dc9cf0d4fd543ce05e29b8dc5bd4f5",
+      "bytes": 44340,
+      "width": 1200,
+      "height": 450
+    },
+    "toyota-vios": {
+      "file": "toyota-vios.webp",
+      "sha256": "93a4285be5604e23f3e52ee65e803f09c23b09ed2770d72e3c61cd910734cd46",
+      "bytes": 64340,
+      "width": 1200,
+      "height": 450
+    },
+    "vinfast-limo-green": {
+      "file": "vinfast-limo-green.webp",
+      "sha256": "f3a4163d804ab3bd77daf1612d8e4b8de65a4a4191017538ccc3cf858d586c3a",
+      "bytes": 62272,
+      "width": 1200,
+      "height": 450
+    },
+    "vinfast-vf-2": {
+      "file": "vinfast-vf-2.webp",
+      "sha256": "a49e97e9c93b8ab17e53e3d792ad2266f098f1834892ff793e99a027f5f30942",
+      "bytes": 44328,
+      "width": 1200,
+      "height": 450
+    },
+    "vinfast-vf-3": {
+      "file": "vinfast-vf-3.webp",
+      "sha256": "205299c05c1be0a1a1b76d8adeea6122584aea54b0e1be8c8cf1f53473a092f5",
+      "bytes": 50896,
+      "width": 1200,
+      "height": 450
+    },
+    "vinfast-vf-5": {
+      "file": "vinfast-vf-5.webp",
+      "sha256": "67311badd824144d24a2c5b7c4fb4b7d2d6532d788b6a9f3c8349d8eccad7521",
+      "bytes": 63322,
+      "width": 1200,
+      "height": 450
+    },
+    "vinfast-vf-6": {
+      "file": "vinfast-vf-6.webp",
+      "sha256": "62aa303f25fb6a1e80640acfe3d9a3a52a61fdb65c50b8bba5cdc2102bacf825",
+      "bytes": 59188,
+      "width": 1200,
+      "height": 450
+    },
+    "vinfast-vf-7": {
+      "file": "vinfast-vf-7.webp",
+      "sha256": "05798d8ebdad5abe007cbf77eac17c5d61a260c17d8cb00662e33de43ebc8075",
+      "bytes": 54616,
+      "width": 1200,
+      "height": 450
+    },
+    "vinfast-vf-8": {
+      "file": "vinfast-vf-8.webp",
+      "sha256": "b06198e3b37de7e1f8a086ac55b7cdc147c994d2f6ef3274964e109ebcd6827c",
+      "bytes": 58956,
+      "width": 1200,
+      "height": 450
+    },
+    "vinfast-vf-9": {
+      "file": "vinfast-vf-9.webp",
+      "sha256": "5f54a2a33d956a1f0f4fcf4f6f5e0c0a0f8563dc7888c3d842e50bdd67c57831",
+      "bytes": 57156,
+      "width": 1200,
+      "height": 450
+    },
+    "vinfast-vf-wild": {
+      "file": "vinfast-vf-wild.webp",
+      "sha256": "45fb06b523fc3c63febfff6ba90143da700851ae61e9193181fe6685bdd41004",
+      "bytes": 32406,
+      "width": 1200,
+      "height": 450
+    },
+    "volkswagen-viloran": {
+      "file": "volkswagen-viloran.webp",
+      "sha256": "f66c620270e3dab123ac63259d714b0b5ea99c84e8c013e9f31a02d1aa054e4b",
+      "bytes": 34598,
+      "width": 1200,
+      "height": 450
+    }
+  }
+}
